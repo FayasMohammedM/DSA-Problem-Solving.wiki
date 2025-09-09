@@ -17,7 +17,7 @@
 
 ✅ [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
 
-🟨 [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/)
+✅ [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/)
 
 ### Medium
 🟨 [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)
