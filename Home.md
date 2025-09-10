@@ -24,6 +24,7 @@
 
 ✅ [Closest Pair from Sorted Arrays](https://www.geeksforgeeks.org/problems/find-the-closest-pair-from-two-arrays4215/1)
 
+✅ [[3Sum Closest](https://leetcode.com/problems/3sum-closest/)
 ### Hard
 🟨 [Two Pointers Hard Problems (Google/Amazon practice)](https://www.interviewbit.com/courses/programming/two-pointers/)
 
