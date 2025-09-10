@@ -22,7 +22,7 @@
 ### Medium
 ✅ [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)
 
-🟨 [Closest Pair from Sorted Arrays](https://www.interviewbit.com/problems/closest-pair-from-sorted-arrays/)
+✅ [Closest Pair from Sorted Arrays](https://www.geeksforgeeks.org/problems/find-the-closest-pair-from-two-arrays4215/1)
 
 ### Hard
 🟨 [Two Pointers Hard Problems (Google/Amazon practice)](https://www.interviewbit.com/courses/programming/two-pointers/)
