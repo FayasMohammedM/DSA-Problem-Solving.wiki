@@ -1,111 +1,81 @@
-📊 DSA Problem Solving Tracker
+### 📊 DSA Problem Solving Tracker
 
-Legend:
+**Legend:**
+- ✅ **Completed:** Problem solved.
+- 🟨 **To Solve:** Problem to be worked on.
 
-    ✅ Completed: Problem solved.
+---
 
-    🟨 To Solve: Problem to be worked on.
+### **Arrays**
 
-Arrays
+#### **Easy**
+- ✅ [Find Maximum in an Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/0)
+- ✅ [Sum of the First N Numbers](https://leetcode.com/problems/sum-of-square-numbers/)
+- ✅ [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
+- ✅ [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
+- ✅ [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/)
+- ✅ [Intersection of Two Arrays II (Hashing)](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
 
-Easy
+#### **Medium**
+- ✅ [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+- ✅ [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)
+- ✅ [Closest Pair from Sorted Arrays](https://www.geeksforgeeks.org/problems/find-the-closest-pair-from-two-arrays4215/1)
+- ✅ [3Sum Closest](https://leetcode.com/problems/3sum-closest/)
 
-    ✅ [Find Maximum in an Array](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/0)
+#### **Hard**
+- ✅ [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+- 🟨 [Two Pointers Hard Problems (Google/Amazon practice)](https://www.interviewbit.com/courses/programming/two-pointers/)
 
-    ✅ [Sum of the First N Numbers](https://leetcode.com/problems/sum-of-square-numbers/)
+---
 
-    ✅ [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
+### **Prefix Sum**
 
-    ✅ [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
+#### **Conceptual**
+- 🟨 [How Do Dynamic Arrays Work?](https://www.geeksforgeeks.org/how-do-dynamic-arrays-work/) *(conceptual)*
 
-    ✅ [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/)
+#### **Easy**
+- 🟨 [Range Sum Query – Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
+- 🟨 [Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/)
+- 🟨 [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)
 
-    🟨 [Intersection of Two Arrays II (Hashing)](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
+#### **Medium**
+- 🟨 [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
+- 🟨 [Range Sum Query 2D – Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/)
+- 🟨 [Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/)
 
-Medium
+#### **Hard**
+- 🟨 [Number of Submatrices That Sum to Target](https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/)
 
-    ✅ [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+---
 
-    ✅ [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/)
+### **Hashing**
 
-    ✅ [Closest Pair from Sorted Arrays](https://www.geeksforgeeks.org/problems/find-the-closest-pair-from-two-arrays4215/1)
+#### **Easy**
+- 🟨 [Count Elements with Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/)
+- 🟨 [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/)
+- 🟨 [Longest Consecutive Sequence](https://www.interviewbit.com/problems/longest-consecutive-sequence/)
+- 🟨 [Longest Substring Without Repeat](https://www.interviewbit.com/problems/longest-substring-without-repeat/)
+- 🟨 [Colorful Number](https://www.interviewbit.com/problems/colorful-number/)
+- 🟨 [Shaggy and Distances](https://www.interviewbit.com/problems/shaggy-and-distances/)
+- 🟨 [Subarray with 0 Sum](https://www.interviewbit.com/problems/sub-array-with-0-sum/)
+- 🟨 [Sort Array in Given Order](https://www.interviewbit.com/problems/sort-array-in-given-order/)
 
-    ✅ [3Sum Closest](https://leetcode.com/problems/3sum-closest/)
+#### **Medium**
+- 🟨 [Window String](https://www.interviewbit.com/problems/window-string/)
 
-Hard
+---
 
-    ✅ [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+### **Strings**
 
-    🟨 [Two Pointers Hard Problems (Google/Amazon practice)](https://www.interviewbit.com/courses/programming/two-pointers/)
+#### **Easy**
+- 🟨 [Longest Common Prefix (InterviewBit)](https://www.interviewbit.com/problems/longest-common-prefix/)
+- 🟨 [Repeated Substring Pattern (LeetCode)](https://leetcode.com/problems/repeated-substring-pattern/)
 
-Prefix Sum
+#### **Medium**
+- 🟨 [Valid Palindrome II (LeetCode)](https://leetcode.com/problems/valid-palindrome-ii/)
+- 🟨 [Repeated String Match](https://leetcode.com/problems/repeated-string-match/)
+- 🟨 [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
 
-Conceptual
-
-    🟨 [How Do Dynamic Arrays Work?](https://www.geeksforgeeks.org/how-do-dynamic-arrays-work/) (conceptual)
-
-Easy
-
-    🟨 [Range Sum Query – Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
-
-    🟨 [Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/)
-
-    🟨 [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)
-
-Medium
-
-    🟨 [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
-
-    🟨 [Range Sum Query 2D – Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/)
-
-    🟨 [Matrix Block Sum](https://leetcode.com/problems/matrix-block-sum/)
-
-Hard
-
-    🟨 [Number of Submatrices That Sum to Target](https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/)
-
-Hashing
-
-Easy
-
-    🟨 [Count Elements with Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/)
-
-    🟨 [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/)
-
-    🟨 [Longest Consecutive Sequence](https://www.interviewbit.com/problems/longest-consecutive-sequence/)
-
-    🟨 [Longest Substring Without Repeat](https://www.interviewbit.com/problems/longest-substring-without-repeat/)
-
-    🟨 [Colorful Number](https://www.interviewbit.com/problems/colorful-number/)
-
-    🟨 [Shaggy and Distances](https://www.interviewbit.com/problems/shaggy-and-distances/)
-
-    🟨 [Subarray with 0 Sum](https://www.interviewbit.com/problems/sub-array-with-0-sum/)
-
-    🟨 [Sort Array in Given Order](https://www.interviewbit.com/problems/sort-array-in-given-order/)
-
-Medium
-
-    🟨 [Window String](https://www.interviewbit.com/problems/window-string/)
-
-Strings
-
-Easy
-
-    🟨 [Longest Common Prefix (InterviewBit)](https://www.interviewbit.com/problems/longest-common-prefix/)
-
-    🟨 [Repeated Substring Pattern (LeetCode)](https://leetcode.com/problems/repeated-substring-pattern/)
-
-Medium
-
-    🟨 [Valid Palindrome II (LeetCode)](https://leetcode.com/problems/valid-palindrome-ii/)
-
-    🟨 [Repeated String Match](https://leetcode.com/problems/repeated-string-match/)
-
-    🟨 [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
-
-Hard
-
-    🟨 [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/)
-
-    🟨 [Closest Palindrome](https://leetcode.com/problems/find-the-closest-palindrome/)
+#### **Hard**
+- 🟨 [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/)
+- 🟨 [Closest Palindrome](https://leetcode.com/problems/find-the-closest-palindrome/)
