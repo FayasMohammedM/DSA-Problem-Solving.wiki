@@ -6,10 +6,10 @@
 ✅ [Sum of the First N Numbers](https://leetcode.com/problems/sum-of-square-numbers/)
 
 ## 02. Intermediate Array Problems
-🟨 [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+✅ [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
 
 ## 03. Advanced Array Challenges
-🟨 [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+✅ [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 
 ## 04. Arrays Part 1: Homework
 ### Easy
