@@ -30,9 +30,6 @@
 
 ### **Prefix Sum**
 
-#### **Conceptual**
-- 🟨 [How Do Dynamic Arrays Work?](https://www.geeksforgeeks.org/how-do-dynamic-arrays-work/) *(conceptual)*
-
 #### **Easy**
 - 🟨 [Range Sum Query – Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
 - 🟨 [Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/)
